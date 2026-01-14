@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StyleGenie AI - Smart Outfit Recommendations</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Quicksand', 'sans-serif'],
+              display: ['Outfit', 'sans-serif'],
+            },
+            colors: {
+              genie: {
+                50: '#fdf4ff', // Very light pink/purple
+                100: '#fae8ff',
+                200: '#f0d1ff',
+                300: '#e879f9', // Pop accent
+                400: '#c084fc', // Lavender
+                500: '#a855f7', // Purple
+                600: '#9333ea',
+                800: '#6b21a8',
+                900: '#581c87',
+              },
+              pastel: {
+                pink: '#fce7f3',
+                blue: '#e0f2fe',
+                mint: '#d1fae5',
+                cream: '#fffbeb',
+              }
+            },
+            borderRadius: {
+              '4xl': '2rem',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #fdf4ff; /* genie-50 */
+        background-image: 
+          radial-gradient(at 0% 0%, rgba(244, 114, 182, 0.1) 0px, transparent 50%),
+          radial-gradient(at 100% 100%, rgba(192, 132, 252, 0.1) 0px, transparent 50%);
+        background-attachment: fixed;
+      }
+      .fade-in {
+        animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); scale: 0.98; }
+        to { opacity: 1; transform: translateY(0); scale: 1; }
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #e9d5ff;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #c084fc;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
